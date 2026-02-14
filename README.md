@@ -1,4 +1,4 @@
-# Azure DevOps Certificate Handling Demo
+# Azure DevOps Certificate Handling
 
 Minimal Azure DevOps pipeline demonstrating secure certificate
 retrieval from Azure Key Vault and runtime validation.
